@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="title desc">
+<title id="title">Joca avatar placeholder</title><desc id="desc">Friendly illustrated placeholder portrait.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#61d6ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172455"/><stop offset="1" stop-color="#0a0f2e"/></linearGradient></defs>
+<circle cx="150" cy="150" r="150" fill="url(#bg)"/><circle cx="150" cy="153" r="125" fill="#7567ce" opacity=".38"/>
+<path d="M53 300c8-64 44-93 97-93s89 29 97 93" fill="url(#shirt)"/><path d="M117 198h66v52h-66z" fill="#d49a72"/>
+<ellipse cx="150" cy="137" rx="68" ry="83" fill="#efb184"/><path d="M83 126c0-68 30-105 76-105 52 0 77 34 69 101-13-32-35-50-71-53-28-2-53 17-74 57z" fill="#171225"/><path d="M90 90c18-46 55-73 99-59 21 7 38 22 45 43-29-13-49-16-71-14-30 3-50 12-73 30z" fill="#221934"/>
+<ellipse cx="119" cy="137" rx="12" ry="15" fill="#fff"/><ellipse cx="181" cy="137" rx="12" ry="15" fill="#fff"/><circle cx="121" cy="140" r="6" fill="#1b1831"/><circle cx="179" cy="140" r="6" fill="#1b1831"/>
+<path d="M105 113c10-8 22-9 33-2M162 111c11-7 23-6 33 2" fill="none" stroke="#302039" stroke-width="8" stroke-linecap="round"/>
+<path d="M144 142c-3 14-5 23 7 26" fill="none" stroke="#c98062" stroke-width="5" stroke-linecap="round"/>
+<path d="M102 167c8 48 32 64 49 64s43-17 49-64c-17 14-31 18-49 18-18 0-32-5-49-18z" fill="#2a1a27"/><path d="M123 181c17 12 40 12 56 0-5 20-17 29-28 29-12 0-23-9-28-29z" fill="#fff"/>
+<circle cx="83" cy="145" r="14" fill="#e9a67d"/><circle cx="217" cy="145" r="14" fill="#e9a67d"/>
+</svg>

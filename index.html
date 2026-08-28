@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070921">
+  <meta name="description" content="O nosso Joca (Armando) vai ser pai, novamente!.">
+  <title>Joca | Future Dad Survival Fund</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true"></div>
+
+  <span class="decor decor-bottle" aria-hidden="true">🍼</span>
+  <span class="decor decor-bear" aria-hidden="true">🧸</span>
+  <span class="decor decor-star-one" aria-hidden="true">✦</span>
+  <span class="decor decor-star-two" aria-hidden="true">✧</span>
+
+  <main class="page">
+    <nav class="language-switch" aria-label="Language selector">
+      <button type="button" data-lang="pt" class="active" aria-pressed="true">🇵🇹 <span>PT</span></button>
+      <button type="button" data-lang="en" aria-pressed="false">🇬🇧 <span>EN</span></button>
+    </nav>
+
+    <header class="hero">
+      <div class="portrait-wrap" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <img class="portrait" src="assets/joca-avatar.svg" alt="Illustrated placeholder portrait for Joca">
+      </div>
+
+      <p class="kicker" data-i18n="kicker">UMA NOVA AVENTURA COMEÇA EM BREVE</p>
+      <h1>
+        <span class="title-top" data-i18n="title1">Paizão a chegar!</span>
+        <span class="title-gradient" data-i18n="title2">Fundo de Sobrevivência</span>
+      </h1>
+      <p class="intro" data-i18n="intro">Ajuda o <strong>Joca</strong> na <s>primeira</s> grande aventura!</p>
+    </header>
+
+    <section class="panel fund" aria-labelledby="fund-title">
+      <div class="fund-heading">
+        <div>
+          <p class="eyebrow" id="fund-title" data-i18n="raised">Angariado</p>
+          <div class="amount"><strong id="raised">€640</strong><span>/</span><span id="goal">€1.500</span></div>
+        </div>
+        <div class="percent-pill" id="fundPercent">43%</div>
+      </div>
+      <div class="track" role="progressbar" aria-label="Fundraising progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="43">
+        <div class="fill" id="fundFill"></div>
+      </div>
+      <p class="note"><span class="note-heart">♥</span> <span data-i18n="note">Cada euro ajuda. E o café também conta ☕</span></p>
+    </section>
+
+    <div class="section-label"><span>✦</span><span data-i18n="weapon">Escolhe a tua arma</span><span>✦</span></div>
+
+    <section class="pay-grid" aria-label="Payment options">
+      <button class="panel pay pay-mb" type="button" data-copy="918683231" aria-label="Copy MB Way number">
+        <span class="payment-logo mb-logo" aria-hidden="true">MB</span>
+        <span class="pay-copy">
+          <span class="pay-title">MB WAY</span>
+          <span class="handle">918 683 231</span>
+          <span class="copy-action"><span data-i18n="copy">TOCAR PARA COPIAR</span><span aria-hidden="true">⧉</span></span>
+        </span>
+      </button>
+
+      <button class="panel pay pay-revolut" type="button" data-copy="brunorevolut" aria-label="Copy Revolut username">
+        <span class="payment-logo revolut-logo" aria-hidden="true">R</span>
+        <span class="pay-copy">
+          <span class="pay-title">REVOLUT</span>
+          <span class="handle">@brunorevolut</span>
+          <span class="copy-action"><span data-i18n="copy">TOCAR PARA COPIAR</span><span aria-hidden="true">⧉</span></span>
+        </span>
+      </button>
+    </section>
+
+    <section class="panel countdown-card" aria-labelledby="arrival-title">
+      <div class="arrival-copy">
+        <p class="eyebrow" id="arrival-title" data-i18n="arrival">Chegada prevista</p>
+        <p class="arrival-date" data-i18n="anyday">6 de novembro...</p>
+      </div>
+      <div class="countdown">
+        <div class="time"><strong id="days">--</strong><span data-i18n="days">DIAS</span></div>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="time"><strong id="hours">--</strong><span data-i18n="hours">HORAS</span></div>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="time"><strong id="minutes">--</strong><span data-i18n="minutes">MINUTOS</span></div>
+      </div>
+      <div class="heart-wrap" aria-hidden="true"><span class="heart">♥</span></div>
+    </section>
+
+    <footer class="footer">
+      <span aria-hidden="true">🏆</span>
+      <span data-i18n="legend">Diz a lenda que cada €10 aumenta a perícia para trocar fraldas em</span>
+      <strong>1%</strong>.
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
