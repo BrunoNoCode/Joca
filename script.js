@@ -1,5 +1,5 @@
 const CONFIG = {
-  raised: 180,
+  raised: 215,
   goal: 500,
   dueDate: '2026-11-06T00:00:00+00:00'
 };
