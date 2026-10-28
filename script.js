@@ -1,7 +1,7 @@
 const CONFIG = {
-  raised: 444,
+  raised: 500,
   goal: 500,
-  dueDate: '2026-11-06T00:00:00+00:00'
+  dueDate: '2026-10-31T00:00:00+00:00'
 };
 
 const I18N = {
