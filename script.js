@@ -19,7 +19,7 @@ const I18N = {
     days: 'DIAS',
     hours: 'HORAS',
     minutes: 'MINUTOS',
-    anyday: '6 de novembro...',
+    anyday: '31 de Outubro...',
     legend: 'Diz a lenda que cada €10 aumenta a perícia para trocar fraldas em',
     copied: 'Copiado!'
   },
@@ -37,7 +37,7 @@ const I18N = {
     days: 'DAYS',
     hours: 'HOURS',
     minutes: 'MINUTES',
-    anyday: '6 November...',
+    anyday: 'October 31...',
     legend: 'Legend says every €10 donated increases diaper-changing skills by',
     copied: 'Copied!'
   }
